@@ -85,7 +85,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 				<link rel="icon" href="/logo.png" />
 				<meta
 					name="description"
-					content="IT Lab is een initiatief voor studenten, door studenten van HoGent."
+					content="IT Lab is een initiatief voor studenten, door studenten van HOGENT."
 				/>
 			</Head>
 
